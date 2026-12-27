@@ -1,0 +1,72 @@
+@keyframes levitation {
+	0% {
+		transform: translateY(0);
+	}
+	100% {
+		transform: translateY(-15px);
+	}
+}
+
+.popoverSection,
+.popoverEndGame {
+	&:popover-open {
+		background-color: var(--bg-surface);
+		display: flex;
+		flex-direction: column;
+		margin: auto;
+		inset: 0;
+		align-items: center;
+		justify-content: center;
+		width: 500px;
+		max-width: 90vw;
+		height: 320px;
+		padding: var(--space-md);
+		border: solid 6px var(--border-color);
+		border-radius: var(--radius-md);
+		box-shadow: 0 var(--space-sm) var(--space-md) var(--box-shadow-color);
+		transition: var(--transition-fast);
+		animation: levitation 2.5s ease-in-out infinite alternate;
+		&::backdrop {
+			background-color: rgba(29, 53, 87, 0.45);
+		}
+		#popoverForm {
+			width: 80%;
+			#popoverFormLabel {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				color: var(--text-main);
+				gap: var(--space-sm);
+				#hiddenWord {
+					width: 100%;
+					border: solid 3px var(--border-color);
+					padding: 0 var(--space-md);
+					outline-offset: 6px;
+					outline-color: var(--primary-color);
+				}
+			}
+		}
+
+		#conteneurPopoverBouton {
+			display: flex;
+			justify-content: center;
+			margin: var(--space-md) 0;
+		}
+	}
+}
+
+.popoverEndGame {
+	&:popover-open {
+		#endGameBouton {
+			display: block;
+			margin: 0 auto;
+		}
+
+		#titleEndGame,
+		#textEndGame {
+			text-align: center;
+			padding-bottom: var(--space-md);
+		}
+	}
+}

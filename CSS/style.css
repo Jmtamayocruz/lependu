@@ -1,0 +1,8 @@
+/**les variables et les règles globales */
+@import url("./base.css");
+
+/**les sections de la page */
+@import url("./header.css");
+@import url("./bonhomme.css");
+@import url("./jeu.css");
+@import url("./popover.css");

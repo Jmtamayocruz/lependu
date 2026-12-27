@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./CSS/style.css" />
+		<title>Le Pendu du Web</title>
+	</head>
+	<body>
+		<!--Section pop over pour le mot à trouver-->
+		<section class="popoverSection" id="popoverWord" popover>
+			<form id="popoverForm">
+				<label id="popoverFormLabel"
+					>Introduis ton mot :
+					<input
+						type="text"
+						id="hiddenWord"
+						required
+						minlength="2"
+						autofocus
+						autocomplete="off" />
+				</label>
+				<div id="conteneurPopoverBouton">
+					<button
+						id="sendWord"
+						class="bouton"
+						popovertargetaction="hide"
+						type="submit">
+						Envoyer le mot
+					</button>
+				</div>
+			</form>
+		</section>
+
+		<!--Section du jeu-->
+		<section id="general-section" class="section">
+			<!--En-tête du jeu-->
+			<header id="header-game">
+				<h1>Le Pendu</h1>
+				<p>Trouve le mot caché !</p>
+				<button
+					class="bouton"
+					id="hiddenWordBouton"
+					popovertarget="popoverWord">
+					Ajoute ton mot à trouver
+				</button>
+			</header>
+			<div id="jeu">
+				<!--Conteneur du dessin du bonhomme du pendu-->
+				<div id="bonhomme">
+					<!-- la potence -->
+					<div class="part" id="base" hidden></div>
+					<div class="part" id="pole" hidden></div>
+					<div class="part" id="beam" hidden></div>
+					<div class="part" id="rope" hidden></div>
+
+					<!-- le bonhomme en brindilles -->
+					<div class="part" id="head" hidden></div>
+					<div class="flex" id="upperBody">
+						<div class="part" id="leftArm" hidden></div>
+						<div class="part" id="body" hidden></div>
+						<div class="part" id="rightArm" hidden></div>
+					</div>
+					<div class="flex" id="lowerBody">
+						<div class="part" id="leftLeg" hidden></div>
+						<div class="part" id="rightLeg" hidden></div>
+					</div>
+				</div>
+
+				<!--Conteneur de l'indice du nombre de lettres + affichage des lettres trouvées-->
+				<div id="conteneurIndice">
+					<p id="warning"></p>
+					<p id="usedLetters"></p>
+					<input
+						type="text"
+						id="mot"
+						readonly
+						aria-label="Lettres trouvées du mot secret" />
+				</div>
+
+				<div id="conteneurLetterForm">
+					<form id="letterForm" method="post">
+						<label id="letterLabel"
+							>Vérifiez votre lettre
+							<input
+								type="text"
+								name="letter"
+								id="responseLetter"
+								autocomplete="off"
+								maxlength="1" />
+						</label>
+						<button id="sendLetterBouton" type="submit">
+							Envoyer ma lettre
+						</button>
+					</form>
+				</div>
+			</div>
+		</section>
+
+		<!--Section popover pour la fin de partie-->
+		<section class="popoverEndGame" id="popoverEndGame" popover="manual">
+			<div id="conteneurEndGame">
+				<h2 id="titleEndGame">Lorem ipsum !</h2>
+				<p id="textEndGame">Vous avez gagné !</p>
+				<button
+					id="endGameBouton"
+					class="bouton"
+					type="button"
+					popovertarget="popoverEndGame"
+					popovertargetaction="hide"
+					autofocus>
+					Rejouer
+				</button>
+			</div>
+		</section>
+
+		<script src="pendu.js"></script>
+	</body>
+</html>

@@ -1,0 +1,88 @@
+/* =========================================
+   VARIABLES GLOBALES (:root)
+   ========================================= */
+:root {
+	/* Couleurs */
+	--bg-page: #e0f4ff;
+	--bg-surface: #ffffff;
+	--primary-color: #ff595e;
+	--primary-hover: #e04348;
+	--text-main: #1d3557;
+	--text-muted: #5c7699;
+	--border-color: #ffd166;
+  --box-shadow-color : hsl(0deg 0% 0% / 0.2);
+  --pole-color : #654321;
+
+	/* Typographie */
+	--font-main: Arial, Helvetica, sans-serif;
+
+	/* Espacements & rayons */
+	--space-sm: 0.5rem;
+	--space-md: 1rem;
+	--space-lg: 2rem;
+	--radius-md: 0.75rem;
+	--radius-round: 50%;
+  --radius-ends : 30rem;
+
+	/* Transitions */
+	--transition-fast: 200ms ease;
+}
+
+/* =========================================
+   REMISE À ZÉRO (RESET CSS)
+   ========================================= */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	font-size: 16px;
+}
+
+body {
+	min-height: 100vh;
+	font-family: var(--font-main);
+	font-size: 1.125rem;
+	line-height: 1.5;
+	background-image: 
+		linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)),
+		url(../img/fond.png);
+	background-position: center;
+	background-size: 100% 100%;
+	background-blend-mode: lighten;
+	color: var(--text-main);
+}
+
+input,
+button,
+textarea,
+select {
+	font: inherit;
+	color: inherit;
+}
+
+button {
+	cursor: pointer;
+  color: var(--bg-surface);
+  background-color: var(--primary-color);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  border: none;
+  font-weight: 700;
+  box-shadow: 0 var(--space-sm) var(--space-md) var(--box-shadow-color);
+  width: max-content;
+  transition: var(--transition-fast);
+  &:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-5px);
+    color: var(--bg-surface);
+  }
+}
+
+[hidden] {
+	display: none !important;
+}
