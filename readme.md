@@ -2,9 +2,6 @@
 
 Un jeu du Pendu interactif développé en JavaScript pur (manipulation du DOM), HTML5 sémantique et CSS3 modulaire. Le joueur choisit un mot secret via une fenêtre modale native et tente ensuite de le deviner lettre par lettre avant que le bonhomme ne soit entièrement dessiné.
 
-![Aperçu du Jeu du Pendu](https://via.placeholder.com/800x400.png?text=Apercu+du+Jeu+du+Pendu)
-*(Pense à remplacer ce lien par une vraie capture d'écran ou un GIF de ton jeu une fois ajouté dans ton dépôt !)*
-
 ---
 
 ## 📌 Présentation du Projet
@@ -59,14 +56,6 @@ Ce projet consiste à recréer le célèbre jeu du **Pendu** directement dans le
    * Si la lettre est dans le mot, elle s'affiche à toutes ses positions.
    * Si la lettre est absente, une nouvelle partie de la potence ou du bonhomme apparaît (10 erreurs maximum).
 5. **Fin de partie** : Trouve toutes les lettres pour gagner, ou clique sur **"Rejouer"** dans la fenêtre de fin pour lancer une nouvelle manche.
-
----
-
-## 📸 Captures d'écran
-
-| Écran d'accueil & Mot secret | En cours de partie | Fin de partie |
-| :---: | :---: | :---: |
-| ![Accueil](https://via.placeholder.com/250x180.png?text=Accueil) | ![Jeu](https://via.placeholder.com/250x180.png?text=En+cours) | ![Fin](https://via.placeholder.com/250x180.png?text=Fin+de+partie) |
 
 ---
 
